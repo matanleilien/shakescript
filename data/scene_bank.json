@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "rigid_hourly_check",
+      "type": "RIGID",
+      "description": "בדיקת קשר שעה",
+      "frequency_descriptor": "פעם בכל שעה בחלון היומי",
+      "constraints": { "fixed_times": ["08:00:00", "09:00:00", "10:00:00", "11:00:00"] }
+    },
+    {
+      "id": "flex_supply_arrival",
+      "type": "FLEX",
+      "description": "הגעת אספקה",
+      "frequency_descriptor": "1-2 פעמים בשבוע בשעות היום",
+      "constraints": { "occurrences_per_period": { "per": "week", "min": 1, "max": 2 } }
+    },
+    {
+      "id": "free_incident_sighting",
+      "type": "FREE",
+      "description": "זיהוי דמות חשודה",
+      "frequency_descriptor": "אד הוק",
+      "constraints": {}
+    },
+    {
+      "id": "free_routine_log",
+      "type": "FREE",
+      "description": "דיווח מצב שגרתי",
+      "frequency_descriptor": "אד הוק",
+      "constraints": {}
+    }
+  ]
+}

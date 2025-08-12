@@ -1,0 +1,13 @@
+{
+  "id": "scenario_patrol_1",
+  "title": "סיור במרחב אלפא",
+  "story": "פעילות סיור אבטחה שגרתית במרחב אלפא עם אירועי אספקה ומקרי חריג מזדמנים.",
+  "main_actors": [
+    {"id": "act_lead", "callsign": "מוביל", "speaker_type": "STRONG"},
+    {"id": "act_lookout", "callsign": "תצפית", "speaker_type": "WEAK"},
+    {"id": "act_log", "callsign": "רישום", "speaker_type": "DYNAMIC"}
+  ],
+  "secondary_actors": [
+    {"id": "sec_supply", "callsign": "אספקה", "speaker_type": "STRONG"}
+  ]
+}
